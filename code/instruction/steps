@@ -1,0 +1,31 @@
+Create the project:
+
+bash
+npm create vite@latest chat-ui -- --template react
+cd chat-ui
+npm install
+
+
+2. Install Tailwind:
+
+bash
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+
+3. Start:
+
+bash
+npm run dev
+
+ js
+module.exports = {
+  content: [
+    './index.html',
+    './src/**/*.{js,jsx,ts,tsx}',
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
